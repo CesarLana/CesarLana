@@ -25,6 +25,14 @@
 <img src="https://img.shields.io/badge/Entra_ID_(Azure_AD)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Entra ID" />
 <img src="https://img.shields.io/badge/ServiceNow_(ITSM)-293E40?style=flat-square&logo=servicenow&logoColor=white" alt="ServiceNow" />
 
+<br/><br/>
+
+<a href="https://www.credly.com/go/3hb1JxPlm259mrDogJRIEA">
+  <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="150" alt="AWS Certified Cloud Practitioner" />
+</a>
+<br/>
+<sub><b>AWS Certified Cloud Practitioner</b> · válido até Novembro/2029 · clique na badge para verificar no Credly</sub>
+
 </div>
 
 ---
